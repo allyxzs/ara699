@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430">
+<rect width="760" height="430" fill="#10182e"/>
+<text x="24" y="36" font-family="Georgia,serif" font-size="21" fill="#f0e6c8">ARA 699 · constelação da família 6xx</text>
+<text x="24" y="58" font-family="monospace" font-size="12" fill="#a8b6d8">99 agentes (600–698) sob a cúpula do planetário</text>
+<circle cx="65" cy="246" r="3" fill="#f0e6c8"><title>600 Orquestrador</title></circle>
+<circle cx="632" cy="74" r="3" fill="#f0e6c8"><title>601 Sincronizador de Arquivos</title></circle>
+<circle cx="560" cy="128" r="3" fill="#f0e6c8"><title>602 Ponte de Calendários</title></circle>
+<circle cx="103" cy="165" r="3" fill="#f0e6c8"><title>603 Ponte de Mensagens</title></circle>
+<circle cx="671" cy="219" r="3" fill="#f0e6c8"><title>604 Webhooks Hub</title></circle>
+<circle cx="214" cy="257" r="3" fill="#f0e6c8"><title>605 Agendador Universal</title></circle>
+<circle cx="142" cy="85" r="3" fill="#f0e6c8"><title>606 Monitor de Mudanças</title></circle>
+<circle cx="69" cy="139" r="3" fill="#f0e6c8"><title>607 Backup Automático</title></circle>
+<circle cx="253" cy="176" r="3" fill="#f0e6c8"><title>608 Publicador Multicanal</title></circle>
+<circle cx="180" cy="230" r="3" fill="#f0e6c8"><title>609 Coletor de Feeds</title></circle>
+<circle cx="107" cy="268" r="3" fill="#f0e6c8"><title>610 Transformador de Dados</title></circle>
+<circle cx="291" cy="112" r="3" fill="#f0e6c8"><title>611 Notificações Inteligentes</title></circle>
+<circle cx="218" cy="150" r="3" fill="#f0e6c8"><title>612 Formulários Vivos</title></circle>
+<circle cx="402" cy="203" r="3" fill="#f0e6c8"><title>613 CRM Leve</title></circle>
+<circle cx="329" cy="241" r="3" fill="#f0e6c8"><title>614 Faturas Automáticas</title></circle>
+<circle cx="257" cy="85" r="3" fill="#f0e6c8"><title>615 Relatórios Programados</title></circle>
+<circle cx="440" cy="123" r="3" fill="#f0e6c8"><title>616 Arquivador de Chats</title></circle>
+<circle cx="368" cy="176" r="3" fill="#f0e6c8"><title>617 Sincronizador de Notas</title></circle>
+<circle cx="551" cy="214" r="3" fill="#f0e6c8"><title>618 Ponte GitHub</title></circle>
+<circle cx="479" cy="268" r="3" fill="#f0e6c8"><title>619 Ponte Social</title></circle>
+<circle cx="406" cy="96" r="3" fill="#f0e6c8"><title>620 Ponte IoT</title></circle>
+<circle cx="590" cy="150" r="3" fill="#f0e6c8"><title>621 RPA Pessoal</title></circle>
+<circle cx="517" cy="187" r="3" fill="#f0e6c8"><title>622 Fila de Tarefas</title></circle>
+<circle cx="445" cy="241" r="3" fill="#f0e6c8"><title>623 Regras Se-Então</title></circle>
+<circle cx="628" cy="279" r="3" fill="#f0e6c8"><title>624 Extrator de Anexos</title></circle>
+<circle cx="556" cy="123" r="3" fill="#f0e6c8"><title>625 Organizador Pro</title></circle>
+<circle cx="99" cy="161" r="3" fill="#f0e6c8"><title>626 Migração de Contas</title></circle>
+<circle cx="667" cy="198" r="3" fill="#f0e6c8"><title>627 Espelho de Sites</title></circle>
+<circle cx="594" cy="252" r="3" fill="#f0e6c8"><title>628 Sentinela Web</title></circle>
+<circle cx="137" cy="80" r="3" fill="#f0e6c8"><title>629 Central de Automações</title></circle>
+<circle cx="65" cy="134" r="3" fill="#f0e6c8"><title>630 Ponte Bancária</title></circle>
+<circle cx="248" cy="172" r="3" fill="#f0e6c8"><title>631 Ponte de Pagamentos</title></circle>
+<circle cx="176" cy="225" r="3" fill="#f0e6c8"><title>632 Ponte de Entregas</title></circle>
+<circle cx="103" cy="263" r="3" fill="#f0e6c8"><title>633 Ponte de Estoque</title></circle>
+<circle cx="287" cy="107" r="3" fill="#f0e6c8"><title>634 Ponte de Vendas</title></circle>
+<circle cx="214" cy="145" r="3" fill="#f0e6c8"><title>635 Ponte de Suporte</title></circle>
+<circle cx="142" cy="198" r="3" fill="#f0e6c8"><title>636 Ponte de Voz</title></circle>
+<circle cx="325" cy="236" r="3" fill="#f0e6c8"><title>637 Ponte de Vídeo</title></circle>
+<circle cx="253" cy="80" r="3" fill="#f0e6c8"><title>638 Transcritor Automático</title></circle>
+<circle cx="436" cy="118" r="3" fill="#f0e6c8"><title>639 Tradutor de Fluxos</title></circle>
+<circle cx="364" cy="172" r="3" fill="#f0e6c8"><title>640 Roteador de E-mails</title></circle>
+<circle cx="291" cy="209" r="3" fill="#f0e6c8"><title>641 Triagem Automática</title></circle>
+<circle cx="475" cy="263" r="3" fill="#f0e6c8"><title>642 Aprovador de Fluxos</title></circle>
+<circle cx="402" cy="91" r="3" fill="#f0e6c8"><title>643 Assinatura Digital</title></circle>
+<circle cx="330" cy="145" r="3" fill="#f0e6c8"><title>644 Gerador de Documentos</title></circle>
+<circle cx="513" cy="183" r="3" fill="#f0e6c8"><title>645 Preenchedor de Planilhas</title></circle>
+<circle cx="441" cy="236" r="3" fill="#f0e6c8"><title>646 Comparador Automático</title></circle>
+<circle cx="624" cy="274" r="3" fill="#f0e6c8"><title>647 Sincronizador de Contatos</title></circle>
+<circle cx="552" cy="118" r="3" fill="#f0e6c8"><title>648 Sincronizador de Tarefas</title></circle>
+<circle cx="479" cy="156" r="3" fill="#f0e6c8"><title>649 Sincronizador de Favoritos</title></circle>
+<circle cx="662" cy="194" r="3" fill="#f0e6c8"><title>650 Cofre Sincronizado</title></circle>
+<circle cx="590" cy="247" r="3" fill="#f0e6c8"><title>651 Exportador Universal</title></circle>
+<circle cx="133" cy="75" r="3" fill="#f0e6c8"><title>652 Importador Universal</title></circle>
+<circle cx="61" cy="129" r="3" fill="#f0e6c8"><title>653 Conversor de Formatos</title></circle>
+<circle cx="628" cy="167" r="3" fill="#f0e6c8"><title>654 Compressor em Lote</title></circle>
+<circle cx="172" cy="221" r="3" fill="#f0e6c8"><title>655 Renomeador em Massa</title></circle>
+<circle cx="99" cy="258" r="3" fill="#f0e6c8"><title>656 Marca d'Água em Lote</title></circle>
+<circle cx="667" cy="102" r="3" fill="#f0e6c8"><title>657 Redimensionador em Lote</title></circle>
+<circle cx="210" cy="140" r="3" fill="#f0e6c8"><title>658 OCR em Lote</title></circle>
+<circle cx="138" cy="194" r="3" fill="#f0e6c8"><title>659 Etiquetador Automático</title></circle>
+<circle cx="321" cy="231" r="3" fill="#f0e6c8"><title>660 Classificador de Documentos</title></circle>
+<circle cx="249" cy="75" r="3" fill="#f0e6c8"><title>661 Detector de Duplicados</title></circle>
+<circle cx="176" cy="113" r="3" fill="#f0e6c8"><title>662 Faxina Digital</title></circle>
+<circle cx="360" cy="167" r="3" fill="#f0e6c8"><title>663 Calendário Editorial Automático</title></circle>
+<circle cx="287" cy="205" r="3" fill="#f0e6c8"><title>664 Resposta Automática Inteligente</title></circle>
+<circle cx="471" cy="258" r="3" fill="#f0e6c8"><title>665 Chatbot de Atendimento</title></circle>
+<circle cx="398" cy="86" r="3" fill="#f0e6c8"><title>666 FAQ Automático</title></circle>
+<circle cx="326" cy="140" r="3" fill="#f0e6c8"><title>667 Pesquisa de Satisfação Automática</title></circle>
+<circle cx="509" cy="178" r="3" fill="#f0e6c8"><title>668 Coletor de Avaliações</title></circle>
+<circle cx="437" cy="232" r="3" fill="#f0e6c8"><title>669 Ponte de Reviews</title></circle>
+<circle cx="364" cy="269" r="3" fill="#f0e6c8"><title>670 Monitor de Menções</title></circle>
+<circle cx="547" cy="97" r="3" fill="#f0e6c8"><title>671 Alerta de Crise</title></circle>
+<circle cx="475" cy="151" r="3" fill="#f0e6c8"><title>672 Dashboard Automático</title></circle>
+<circle cx="658" cy="189" r="3" fill="#f0e6c8"><title>673 Planilha Viva</title></circle>
+<circle cx="586" cy="243" r="3" fill="#f0e6c8"><title>674 API para Planilhas</title></circle>
+<circle cx="513" cy="70" r="3" fill="#f0e6c8"><title>675 Ponte de Banco de Dados</title></circle>
+<circle cx="697" cy="124" r="3" fill="#f0e6c8"><title>676 Réplica de Dados</title></circle>
+<circle cx="624" cy="162" r="3" fill="#f0e6c8"><title>677 Retry Inteligente</title></circle>
+<circle cx="552" cy="216" r="3" fill="#f0e6c8"><title>678 Supervisor de Automações</title></circle>
+<circle cx="95" cy="254" r="3" fill="#f0e6c8"><title>679 Auditor de Automações</title></circle>
+<circle cx="663" cy="97" r="3" fill="#f0e6c8"><title>680 Mapa de Integrações</title></circle>
+<circle cx="206" cy="135" r="3" fill="#f0e6c8"><title>681 Catálogo de APIs</title></circle>
+<circle cx="134" cy="189" r="3" fill="#f0e6c8"><title>682 Testador de Integrações</title></circle>
+<circle cx="61" cy="227" r="3" fill="#f0e6c8"><title>683 Simulador de Webhooks</title></circle>
+<circle cx="245" cy="70" r="3" fill="#f0e6c8"><title>684 Gravador de Fluxos</title></circle>
+<circle cx="172" cy="108" r="3" fill="#f0e6c8"><title>685 Macros Universais</title></circle>
+<circle cx="356" cy="162" r="3" fill="#f0e6c8"><title>686 Atalhos Globais</title></circle>
+<circle cx="283" cy="200" r="3" fill="#f0e6c8"><title>687 Gatilhos por Localização</title></circle>
+<circle cx="211" cy="254" r="3" fill="#f0e6c8"><title>688 Gatilhos Contextuais</title></circle>
+<circle cx="394" cy="81" r="3" fill="#f0e6c8"><title>689 Rotinas Domésticas</title></circle>
+<circle cx="321" cy="135" r="3" fill="#f0e6c8"><title>690 Automações do Carro</title></circle>
+<circle cx="249" cy="173" r="3" fill="#f0e6c8"><title>691 Automações de Viagem</title></circle>
+<circle cx="432" cy="211" r="3" fill="#f0e6c8"><title>692 Automações Financeiras</title></circle>
+<circle cx="360" cy="265" r="3" fill="#f0e6c8"><title>693 Automações de Estudo</title></circle>
+<circle cx="543" cy="92" r="3" fill="#f0e6c8"><title>694 Automações de Trabalho</title></circle>
+<circle cx="471" cy="146" r="3" fill="#f0e6c8"><title>695 Automações de Saúde</title></circle>
+<circle cx="398" cy="184" r="3" fill="#f0e6c8"><title>696 Automações Sociais</title></circle>
+<circle cx="582" cy="238" r="3" fill="#f0e6c8"><title>697 Ponte de Agentes</title></circle>
+<circle cx="509" cy="276" r="3" fill="#f0e6c8"><title>698 Barramento de Eventos</title></circle>
+<text x="24" y="334" font-family="monospace" font-size="14" fill="#f0e6c8">Go</text>
+<rect x="170" y="320" width="360" height="17" rx="8" fill="#c9a86a"/>
+<text x="538" y="334" font-family="monospace" font-size="13" fill="#f0e6c8">25</text>
+<text x="24" y="360" font-family="monospace" font-size="14" fill="#f0e6c8">TypeScript</text>
+<rect x="170" y="346" width="360" height="17" rx="8" fill="#c9a86a"/>
+<text x="538" y="360" font-family="monospace" font-size="13" fill="#f0e6c8">25</text>
+<text x="24" y="386" font-family="monospace" font-size="14" fill="#f0e6c8">Python</text>
+<rect x="170" y="372" width="360" height="17" rx="8" fill="#c9a86a"/>
+<text x="538" y="386" font-family="monospace" font-size="13" fill="#f0e6c8">25</text>
+<text x="24" y="412" font-family="monospace" font-size="14" fill="#f0e6c8">Rust</text>
+<rect x="170" y="398" width="345" height="17" rx="8" fill="#c9a86a"/>
+<text x="523" y="412" font-family="monospace" font-size="13" fill="#f0e6c8">24</text>
+</svg>
