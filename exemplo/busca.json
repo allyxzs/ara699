@@ -1,0 +1,1 @@
+{"nota":"POST /api/buscar com este corpo devolve os agentes da família 6xx que casam com o termo, sem precisar de acento. Para sondar de verdade: POST /api/sondar com {\"numero\": 697} — só 127.0.0.1:6970.","termo":"ponte"}
