@@ -1,0 +1,18 @@
+[package]
+name = "ara699"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 699 Central Suprema de Automações — hub final da família 6xx, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara699"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara699"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
